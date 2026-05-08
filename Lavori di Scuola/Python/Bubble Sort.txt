@@ -1,0 +1,40 @@
+# questa stringa assegna una riga di numeri ad un carattere chiamato "vettore"
+# "vettore = [ ]" assegna dei valori ad un carattere
+vettore = [4, 5, 2, 1, 8, 9, 11, 3, 1, 10]
+
+# questa stringa scrive una frase sul terminale
+# "print = (" ")" scrive sul terminale tutto ciò che è scritto tra le virgolette nelle parentesi
+print("il vettore iniziale")
+
+# questa stringa scrive il vettore sul terminale
+# "print ( )" scrive sul terminale il valore dato a "vettore"
+print(vettore)
+
+# questa stringa assegna un valore ad un carattere
+# "k = 0" assegna un valore di 0 a "k"
+k = 0
+
+# questa stringa da un valore ad "i"
+# "i" e "j" sono gli indici
+# "for i in( ):" è usato per ripetere un comando
+# "for i in range( ):" la funzione "range" da un numero di volte che il comando dev'essere ripetuto
+# "range (1, 2, 3):" dove "1" è il numero con cui inizia, "2" è il numero massimo, ma non mostrerà il numero scelto (in questo caso 2) ed infine "3" è il numero di salti che fa tra un numero all'altro
+# "for i in range(len( )):" "len" conta i numeri di caratteri in "vettore" divisi dalla virgola e li rende un numero intero
+for i in range(0, len(vettore)):
+
+   # questa stringa assegna un valore a "j"
+   # è uguale a prima, solo che "j" è sempre "i+1" ovvero 1 in più di i
+   for j in range(i+1, len(vettore)):
+    
+       # queste stringe sistemano il vettore
+       # "if" se il codice dopo "if" è true, allora fa quelli sotto
+       if(vettore[j] <= vettore [i]):
+
+         # queste 3 stringhe creano una variabile temporanea che permette di cambiare il numero più grande con quello più piccolo e così sistemare il vettore
+          k = vettore [i]
+          vettore[i] = vettore [j]
+          vettore[j] = k
+
+# questa stringa è come quella sopra
+print("il vettore finale:")
+print(vettore)

@@ -1,0 +1,49 @@
+# Questa stringa richiede all'utente di mettere un carattere
+# ""carattere" =" qualsiasi cosa scrivi al posto di "carattere" e prima di "=" poi prenderà il valore di quello che c'è scritto dopo
+# "input(" ")" scrive sul terminale tutto quello che è tra le viroglette nelle parentesi
+# "\n" richiede all'utente di inserire un carattere, parola o frase 
+letter = input("Inserisci una lettera:\n")
+
+# questa stringa riconosce se il carattere inserito dall'utente è una vocale
+# "if" significa letteralmente "se", ovvero fa il comando dopo e se è idoneo fa le cose dopo, altrimenti passa a "elif" e/o "else"
+# "letter" è il carattere di prima
+# "in [ ]" significa che se l'utente ha scritto qualcosa che è uguale ad almeno una delle cose tra le parentesi quadre (per dividere una parola da altre basta mettere una virgola), passa ai comandi dopo
+# "print (" ")" scrive tutto quello che c'è scritto tra le virgolette sul terminale
+# "\n" è la cosa scritto dal user
+if letter in ["a","e","i","o","u"]:
+        print("\nè una vocale.\n")
+
+# "elif" preso da "ELse IF", tradotto letteralmente in "altrimenti se", esegue il comando solo se "if" e altri "elif" precedenti erano false
+# "letter" è il carattere di prima
+# "in [ ]" significa che se l'utente ha scritto qualcosa che è uguale ad almeno una delle cose tra le parentesi quadre (per dividere una parola da altre basta mettere una virgola), passa ai comandi dopo
+# "print (" ")" scrive tutto quello che c'è scritto tra le virgolette sul terminale
+# "\n" è quello che ha scritto l'utente
+elif letter in ['0','1','2','3','4','5','6','7','8','9']:
+    print("\nè un numero, non una lettera.\n")
+
+# "else" significa "altrimanti" e si mette alla fine di un comando "If", ovvero se tutti gli "elif" e "if" erano false allora passa a "else" e farà i comandi dopo
+# "print (" ")" scrive tutto quello che c'è scritto tra le virgolette sul terminale
+# "\n" è il carattere scelto dall'utente
+else:
+    print("\nè una consonante.\n")
+ 
+
+
+
+
+
+
+
+
+'''
+letter=input("Enter a letter of the aphabet: ")
+
+if letter == 'a' or letter == 'e' or
+    letter == 'i' or letter == 'u' or
+    letter == 'u':
+    print('It's a vowel')
+elif letter == "y":
+    print("Sometimes it's a vowel... Sometimes it's a consonant")
+else:
+    print("It's a consonant.")
+'''

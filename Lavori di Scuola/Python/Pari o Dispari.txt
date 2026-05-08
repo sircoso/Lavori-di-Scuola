@@ -1,0 +1,24 @@
+# Pari o dispari
+
+# questa stringa richiede all'utente di inserire un numero
+# ""carattere"=int()" trasforma un numero da testo ad un intero
+# "input("frase \n")" richiede che l'utente inserisca un carattere, il carattere andrà al posto di "\n"
+
+a=int(input("Metti un intero:\n"))
+
+# questa stringa fa un piccolo calcolo matematico
+# "if" significa letteralmente "se", ovvero fa il comando dopo e se è idoneo fa le cose sotto, altrimenti passa a "else"
+# "a%2==0" questo comando divide il numero per 2 e controlla se il resto è 0, il numero in questo caso è "a" che abbiamo inserito prima
+if a%2==0:
+
+# questa riga di codice scrive una frase nel terminale
+#"print(" ")" è un comanda che semplicemente scrive sul terminale qualsiasi cosa scrivi tra le virgolette nelle parentesi
+    print("è pari")
+
+# questa stringa viene vista solo se "if" non è adatto
+#"else" significa letteralmente "altrimenti", ovvero, se il comando dopo "if" non è idoneo, passa direttamente qua e svolge i comandi dopo
+else:
+
+# questa riga di codice scrive una frase nel terminale
+#"print(" ")" è un comanda che semplicemente scrive sul terminale qualsiasi cosa scrivi tra le virgolette nelle parentesi
+    print("è dispari")

@@ -1,0 +1,27 @@
+# questo codice serve per trovare la velocità finale con il quale cade un corpo
+
+# questa stringa serve per importare la funzione della radice quadrata come "sqrt"
+from math import sqrt
+
+# questa linea di codice vuole un carattere in input e lo trasforma in numero con la virgola
+# "input" è un comando che richiede che l'utente metta un carattere
+# "float" è un comando che trasforma il carattere in numero
+# "\n" serve per andare a capo 
+h = float(input("Inserisci l'altezza dal quale l'oggetto è lanciato in m/s:\n"))
+
+# Inizializzo una variabile per indicare la costante di Newton
+# ""carattere" =" serve per dare un valore al carattere
+a = 9.81
+
+# questa stringa vuole un carattere in input e lo trasforma in numero con la virgola
+vi = float(input("Inserisci la velocità iniziale in m/s:\n"))
+
+# a questo carattere gli diamo la valuta dell'espressione dopo "="
+# "sqrt ()" è la radice quadrata, per usarla bisogna scrivere "sqrt()" e mettere il valore che si vuole calcolare tra le parentesi
+# "(vi**2)+2*a*h" è una formula matematica dove "(vi**2)" è "vi" è stata scritta prima e "**2" vuol dire che è alla potenza di 2, "+2*a*h" dove "a" e "h" hanno già una valuta scritta in precedenza "+2" è un +2 e "*" è un per (x)
+vf = sqrt ((vi**2)+2*a*h)
+
+# "print" serve per mostrare un frase nel terminale senza che l'utente debba scrivere qualcosa alla fine, a differenza di "input"
+# "%.2f" significa che mette 2 digite dopo la virgola, arrotondando al numero corretto
+# "%vf" serve per inserire il numero "vf" calcolato prima nel posto di "%.2f"
+print ("Questa è la velocità finale %.2f m/s con cui il corpo arriva a terra."%vf)

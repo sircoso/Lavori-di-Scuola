@@ -1,0 +1,31 @@
+# questo codice serve per trovare l'area in un trinagolo
+
+# questa stringa è solo per avere una linea vuota alla fine, perchè così è più difficile confondersi
+print ( )
+
+# questa linea di codice vuole un carattere in input e lo trasforma in numero con la virgola e lo assegna d un carattere grazie a ""carattere" ="
+# "input" è un comando che richiede che l'utente metta un carattere
+# "float" è un comando che trasforma il carattere in numero
+# "\n" serve per andare a capo
+# ""carattere" =" serve per dare un valore ad un carattere
+a = float(input("Inserisci la base del triangolo:\n"))
+
+# questa stringa è solo per avere una linea vuota, perchè così è più difficile confondersi
+print ( )
+
+# questa stringa vuole un carattere in input e lo trasforma in numero con la virgola e lo assegna d un carattere grazie a ""carattere" ="
+b = float(input("Inserisci l'altezza del triangolo:\n"))
+
+# questa stringa è solo per avere una linea vuota, perchè così è più difficile confondersi
+print ( )
+
+# "(a*b)/2" è semplicemente un calcolo matematico, dove "(a*b)" prende i due carattere a cui l'utente ha assegnato il valore prima e li moltiplica fra loro, mentre il "/2" significa diviso (:) 2
+finale = (a*b)/2
+
+# # "print" serve per mostrare un frase nel terminale senza che l'utente debba scrivere qualcosa alla fine, a differenza di "input"
+# "%.2f" significa che mette 2 digite dopo la virgola, arrotondando al numero corretto
+# "%finale" serve per mettere il numero "finale" calcolato prima nel posto di "%.2f"
+print("L'area finale del triangolo è %.2f" %finale)
+
+# questa stringa è solo per avere una linea vuota, perchè così è più difficile confondersi
+print ( )
